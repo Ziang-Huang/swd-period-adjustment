@@ -1,0 +1,5 @@
+cell_id,outcome,J,es80_correct,es80_overfit,IF_es80,IF_closed_form,diff,typeI_pct,CP_lo_pct,CP_hi_pct,pass_IF,pass_typeI
+binary_4p,binary,4,0.0511290322580645,0.0880645161290323,1.7224,1.7321,-0.0097,4.5,3.3,5.98,True,True
+binary_9p,binary,9,0.0354268292682927,0.053141592920354,1.5,1.5119,-0.0119,4.0,2.87,5.41,True,True
+continuous_4p,continuous,4,0.0495535714285714,0.086875,1.7532,1.7321,0.0211,3.8,2.7,5.18,True,True
+continuous_9p,continuous,9,0.0335915492957747,0.0521084337349398,1.5512,1.5119,0.0393,4.4,3.21,5.86,True,True

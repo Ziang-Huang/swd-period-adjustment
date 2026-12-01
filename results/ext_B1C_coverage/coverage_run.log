@@ -1,0 +1,59 @@
+[01/28] binary     J=4 mag=0.0000 (linear) done in 12.3 min | cov0=94.2 cov1=94.9 conv=100/100
+[02/28] binary     J=4 mag=0.0500 (linear) done in 12.7 min | cov0=64.0 cov1=94.8 conv=100/100
+[03/28] binary     J=4 mag=0.1000 (linear) done in 13.3 min | cov0=10.1 cov1=95.2 conv=100/100
+[04/28] binary     J=4 mag=0.1500 (linear) done in 12.2 min | cov0=0.1 cov1=95.5 conv=100/100
+[05/28] binary     J=4 mag=0.2000 (linear) done in 12.2 min | cov0=0.0 cov1=95.2 conv=100/100
+[06/28] binary     J=4 mag=0.3000 (linear) done in 12.2 min | cov0=0.0 cov1=95.0 conv=100/100
+[07/28] binary     J=9 mag=0.0000 (linear) done in 42.3 min | cov0=94.8 cov1=95.5 conv=100/100
+[08/28] binary     J=9 mag=0.0500 (linear) done in 92.4 min | cov0=0.0 cov1=95.6 conv=100/100
+[09/28] binary     J=9 mag=0.1000 (linear) done in 48.0 min | cov0=0.0 cov1=95.1 conv=100/100
+[10/28] binary     J=9 mag=0.1500 (linear) done in 50.6 min | cov0=0.0 cov1=94.7 conv=100/100
+[11/28] binary     J=9 mag=0.2000 (linear) done in 45.1 min | cov0=0.0 cov1=95.0 conv=100/100
+[12/28] binary     J=9 mag=0.3000 (linear) done in 49.0 min | cov0=0.0 cov1=96.4 conv=100/100
+[13/28] continuous J=4 mag=0.0000 (linear) done in 0.5 min | cov0=95.3 cov1=94.8 conv=100/100
+[14/28] continuous J=4 mag=0.0500 (linear) done in 0.5 min | cov0=0.0 cov1=94.7 conv=100/100
+[15/28] continuous J=4 mag=0.1000 (linear) done in 0.5 min | cov0=0.0 cov1=94.6 conv=100/100
+[16/28] continuous J=4 mag=0.1500 (linear) done in 0.5 min | cov0=0.0 cov1=94.6 conv=100/100
+[17/28] continuous J=4 mag=0.2000 (linear) done in 0.5 min | cov0=0.0 cov1=94.8 conv=100/100
+[18/28] continuous J=4 mag=0.3000 (linear) done in 0.5 min | cov0=0.0 cov1=94.5 conv=100/100
+[19/28] continuous J=9 mag=0.0000 (linear) done in 1.4 min | cov0=94.8 cov1=94.6 conv=100/100
+[20/28] continuous J=9 mag=0.0500 (linear) done in 1.4 min | cov0=0.0 cov1=94.5 conv=100/100
+[21/28] continuous J=9 mag=0.1000 (linear) done in 1.5 min | cov0=0.0 cov1=94.4 conv=100/100
+[22/28] continuous J=9 mag=0.1500 (linear) done in 1.5 min | cov0=0.0 cov1=94.3 conv=100/100
+[23/28] continuous J=9 mag=0.2000 (linear) done in 1.5 min | cov0=0.0 cov1=94.5 conv=100/100
+[24/28] continuous J=9 mag=0.3000 (linear) done in 1.6 min | cov0=0.0 cov1=94.5 conv=100/100
+[25/28] binary     J=4 mag=0.0443 (linear_star) done in 25.5 min | cov0=73.2 cov1=95.0 conv=100/100
+[26/28] binary     J=9 mag=0.0115 (linear_star) done in 45.7 min | cov0=79.8 cov1=95.2 conv=100/100
+[27/28] continuous J=4 mag=0.0136 (linear_star) done in 0.5 min | cov0=69.7 cov1=94.8 conv=100/100
+[28/28] continuous J=9 mag=0.0033 (linear_star) done in 1.4 min | cov0=79.9 cov1=94.9 conv=100/100
+Warning message:
+In optwrap(optimizer, devfun, getStart(start, rho$pp), lower = rho$lower,  :
+  convergence code 3 from bobyqa: bobyqa -- a trust region step failed to reduce q
+
+=== COVERAGE SCAN COMPLETE: 28 cells ===
+
+--- Cross-validation vs original B1 (24 linear cells) ---
+binary     J=4 m=0.00 | bias0: -0.0018 vs 0.0002 | empse0: 0.0643 vs 0.0642 | power0: 78.1 vs 78.0 | power1: 35.4 vs 35.4
+binary     J=4 m=0.05 | bias0: 0.0991 vs 0.0987 | empse0: 0.0625 vs 0.0629 | power0: 99.0 vs 99.0 | power1: 37.0 vs 37.0
+binary     J=4 m=0.10 | bias0: 0.1966 vs 0.1976 | empse0: 0.0600 vs 0.0612 | power0: 100.0 vs 100.0 | power1: 39.1 vs 38.0
+binary     J=4 m=0.15 | bias0: 0.2969 vs 0.2961 | empse0: 0.0585 vs 0.0600 | power0: 100.0 vs 100.0 | power1: 41.2 vs 39.6
+binary     J=4 m=0.20 | bias0: 0.3943 vs 0.3949 | empse0: 0.0577 vs 0.0587 | power0: 100.0 vs 100.0 | power1: 43.5 vs 43.2
+binary     J=4 m=0.30 | bias0: 0.5896 vs 0.5904 | empse0: 0.0545 vs 0.0560 | power0: 100.0 vs 100.0 | power1: 46.8 vs 45.9
+binary     J=9 m=0.00 | bias0: 0.0009 vs 0.0010 | empse0: 0.0466 vs 0.0469 | power0: 80.6 vs 79.1 | power1: 46.4 vs 47.0
+binary     J=9 m=0.05 | bias0: 0.2230 vs 0.2232 | empse0: 0.0436 vs 0.0433 | power0: 100.0 vs 100.0 | power1: 51.7 vs 52.8
+binary     J=9 m=0.10 | bias0: 0.4448 vs 0.4453 | empse0: 0.0405 vs 0.0409 | power0: 100.0 vs 100.0 | power1: 57.4 vs 60.0
+binary     J=9 m=0.15 | bias0: 0.6631 vs 0.6641 | empse0: 0.0384 vs 0.0386 | power0: 100.0 vs 100.0 | power1: 63.0 vs 64.0
+binary     J=9 m=0.20 | bias0: 0.8794 vs 0.8796 | empse0: 0.0356 vs 0.0355 | power0: 100.0 vs 100.0 | power1: 67.2 vs 69.0
+binary     J=9 m=0.30 | bias0: 1.2961 vs 1.2976 | empse0: 0.0332 vs 0.0336 | power0: 100.0 vs 100.0 | power1: 74.4 vs 74.6
+continuous J=4 m=0.00 | bias0: -0.0003 vs 0.0004 | empse0: 0.0189 vs 0.0189 | power0: 81.0 vs 82.0 | power1: 36.5 vs 38.4
+continuous J=4 m=0.05 | bias0: 0.0994 vs 0.1000 | empse0: 0.0190 vs 0.0189 | power0: 100.0 vs 100.0 | power1: 36.1 vs 38.4
+continuous J=4 m=0.10 | bias0: 0.1992 vs 0.1997 | empse0: 0.0191 vs 0.0189 | power0: 100.0 vs 100.0 | power1: 36.5 vs 38.4
+continuous J=4 m=0.15 | bias0: 0.2989 vs 0.2994 | empse0: 0.0191 vs 0.0189 | power0: 100.0 vs 100.0 | power1: 36.6 vs 38.4
+continuous J=4 m=0.20 | bias0: 0.3986 vs 0.3991 | empse0: 0.0192 vs 0.0189 | power0: 100.0 vs 100.0 | power1: 36.7 vs 38.4
+continuous J=4 m=0.30 | bias0: 0.5981 vs 0.5986 | empse0: 0.0191 vs 0.0189 | power0: 100.0 vs 100.0 | power1: 37.1 vs 38.4
+continuous J=9 m=0.00 | bias0: 0.0002 vs 0.0000 | empse0: 0.0135 vs 0.0136 | power0: 81.0 vs 80.5 | power1: 46.2 vs 48.1
+continuous J=9 m=0.05 | bias0: 0.2247 vs 0.2245 | empse0: 0.0134 vs 0.0136 | power0: 100.0 vs 100.0 | power1: 46.2 vs 48.1
+continuous J=9 m=0.10 | bias0: 0.4492 vs 0.4490 | empse0: 0.0134 vs 0.0136 | power0: 100.0 vs 100.0 | power1: 45.9 vs 48.1
+continuous J=9 m=0.15 | bias0: 0.6738 vs 0.6736 | empse0: 0.0134 vs 0.0136 | power0: 100.0 vs 100.0 | power1: 46.7 vs 48.1
+continuous J=9 m=0.20 | bias0: 0.8986 vs 0.8983 | empse0: 0.0134 vs 0.0136 | power0: 100.0 vs 100.0 | power1: 46.2 vs 48.1
+continuous J=9 m=0.30 | bias0: 1.3482 vs 1.3479 | empse0: 0.0134 vs 0.0136 | power0: 100.0 vs 100.0 | power1: 45.9 vs 48.1
