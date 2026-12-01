@@ -1,0 +1,2 @@
+"outcome","J","icc","es","n","g_correct_p50","g_correct_p95","g_correct_max","g_overfit_p50","g_overfit_p95","g_overfit_max","share_correct_gt_0.01","share_overfit_gt_0.01","share_correct_gt_0.1","share_overfit_gt_0.1","conv_correct","conv_overfit"
+"continuous",9,0.1,0,1000,5.70435076951981e-05,0.000551503035239875,0.000877189449965954,6.3228071667254e-05,0.000581560016144067,0.000871659722179174,0,0,0,0,100,100
