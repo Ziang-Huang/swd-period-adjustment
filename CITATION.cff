@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Code and results for: When should stepped-wedge trials adjust for period effects? A design-based inflation factor and break-even rule"
+authors:
+  - family-names: Huang
+    given-names: Ziang
+    affiliation: "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA, USA"
+  - family-names: Shults
+    given-names: Justine
+    affiliation: "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA, USA"
+    email: jshults@mail.med.upenn.edu
+license: MIT
+repository-code: "https://github.com/Ziang-Huang/swd-period-adjustment"
+# After the first Zenodo-archived release, add the concept DOI here:
+# doi: 10.5281/zenodo.<concept-id>
