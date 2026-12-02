@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# R session and local workspace files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Editor temporary files
+*~
+*.swp
