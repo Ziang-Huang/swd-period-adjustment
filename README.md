@@ -1,14 +1,10 @@
 # Code and results: When should stepped-wedge trials adjust for period effects?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.0000000.svg)](https://doi.org/10.5281/zenodo.0000000)
-<!-- Replace the placeholder DOI above after archiving on Zenodo. -->
-
 Analysis code, simulation results and figures accompanying the manuscript:
 
 > Huang Z, Shults J. *When should stepped-wedge trials adjust for period
 > effects? A design-based inflation factor and break-even rule.* Manuscript
-> submitted to **Clinical Trials: Journal of the Society for Clinical Trials**
-> (2026).
+> in preparation.
 
 Corresponding author: Justine Shults, PhD
 (jshults@mail.med.upenn.edu), Department of Biostatistics, Epidemiology and
@@ -18,7 +14,14 @@ Informatics, University of Pennsylvania, Philadelphia, PA, USA.
 
 ## 1. Overview
 
-The repository reproduces every number in the manuscript and its supplement:
+This repository contains the R analysis code, archived simulation
+outputs, and figures associated with the manuscript.
+
+The included scripts and archived outputs support inspection
+and reproduction of selected analyses, tables, and figures.
+A complete end-to-end rerun of all Monte Carlo simulations
+and reported interval estimates has not yet been independently
+verified for this release.
 
 - a 24-cell main simulation (canonical balanced stepped-wedge designs;
   J ∈ {4, 5, 7, 9} periods; ICC ∈ {0.05, 0.10, 0.20}; binary and continuous
@@ -56,9 +59,13 @@ for the correspondence between files and manuscript tables/figures.
 
 ### 3.2 Random seeds
 
-All reported numbers are exactly reproducible from fixed L'Ecuyer-CMRG
-master seeds; each driver re-anchors its seed at the start of every cell, so
-results are independent of worker count, execution order and resume history.
+Each simulation driver uses fixed random seeds, as documented
+in the table below.
+
+The listed seeds describe the intended simulation setup.
+Exact reproduction of all reported numerical results,
+including bootstrap confidence-interval endpoints, has not
+yet been independently verified across every analysis module.
 
 | Driver | Master seed |
 |---|---|
