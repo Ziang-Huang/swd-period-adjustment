@@ -1,5 +1,7 @@
 # Code and results: When should stepped-wedge trials adjust for period effects?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24742900.svg)](https://doi.org/10.5281/zenodo.24742900)
+
 Analysis code, simulation results and figures accompanying the manuscript:
 
 > Huang Z, Shults J. *When should stepped-wedge trials adjust for period
@@ -88,10 +90,12 @@ GRAD/UKEQ) and resumes automatically from per-cell checkpoints if restarted;
 the curated `results/` tree in this repository was assembled from those
 outputs. Run `run_swd_scan.R` first — all other drivers look up the es80 of
 the correctly specified model from `results_v2/` — the remaining drivers can
-then be run in any order. The full main grid takes roughly [X CPU-hours —
-fill in from your cluster logs]; the B1C coverage scan takes roughly
-[Y CPU-hours]. Parallelism is controlled by the `N_WORKERS` constant at the
-top of each driver.
+then be run in any order. The full main grid takes roughly 740 CPU-hours (about 
+3 days of wall time with the default N_WORKERS = 10; benchmarked single-core on 
+an Intel Core i9-13900H (Windows), R 4.5.2 + lme4 1.1-38, binary GLMM fits 
+dominate at ~97% of the total); the B1C coverage scan was measured at 8.1 
+wall-hours on 18 workers (~146 CPU-hours) from coverage_run.log. Parallelism is 
+controlled by the N_WORKERS constant at the top of each driver.
 
 > **Note on file headers.** Comments such as "internal pre-submission
 > reviewer comment 2.4(c) / 2.5(c)" in script headers refer to the authors'
@@ -127,4 +131,4 @@ If you use this code or these results, please cite:
 > Huang Z, Shults J. When should stepped-wedge trials adjust for period
 > effects? A design-based inflation factor and break-even rule. *Clinical
 > Trials* (under review), 2026. Code and results:
-> https://doi.org/10.5281/zenodo.0000000 <!-- replace with Zenodo DOI -->
+> https://doi.org/10.5281/zenodo.24742900
