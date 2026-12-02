@@ -1,0 +1,27 @@
+{
+  "title": "Code and results for: When should stepped-wedge trials adjust for period effects? A design-based inflation factor and break-even rule",
+  "description": "Analysis code, simulation results and figures accompanying the manuscript by Huang and Shults (submitted to Clinical Trials: Journal of the Society for Clinical Trials, 2026). The repository reproduces every reported number: a 24-cell main simulation of canonical balanced stepped-wedge cluster randomised trials (J = 4, 5, 7, 9 periods; ICC = 0.05-0.20; binary and continuous outcomes on Cohen's h/d scales), the es80 inflation factor for unnecessary categorical period adjustment and its design-only closed form, the break-even linear trend for MSE with Wald interval coverage (extension B1C), and shape, baseline-risk, design-size, inference-rule, fixed-period, interaction and unequal-cluster-size extensions. All results are exactly reproducible from fixed L'Ecuyer-CMRG master seeds documented in README.md. Code is MIT-licensed; result files and figures are shared under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Huang, Ziang",
+      "affiliation": "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA, USA"
+    },
+    {
+      "name": "Shults, Justine",
+      "affiliation": "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA, USA"
+    }
+  ],
+  "license": { "id": "MIT" },
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "stepped-wedge design",
+    "cluster randomised trial",
+    "period adjustment",
+    "over-adjustment",
+    "statistical power",
+    "simulation study",
+    "R"
+  ]
+}
